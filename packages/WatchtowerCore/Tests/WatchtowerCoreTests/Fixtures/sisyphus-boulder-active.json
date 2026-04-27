@@ -1,0 +1,15 @@
+{
+  "source": "sisyphus",
+  "schemaVersion": 1,
+  "plan_name": "Watchtower MVP Native macOS App",
+  "project_path": "/Users/fixture/watchtower",
+  "parent_session_id": "ses_fixture_parent_123",
+  "active_child_session_ids": ["ses_fixture_child_456"],
+  "current_task": {
+    "number": 2,
+    "title": "Implement read-only collector",
+    "status": "in_progress"
+  },
+  "evidence_dir": ".sisyphus/evidence",
+  "updated_at": "2026-04-27T09:31:00Z"
+}

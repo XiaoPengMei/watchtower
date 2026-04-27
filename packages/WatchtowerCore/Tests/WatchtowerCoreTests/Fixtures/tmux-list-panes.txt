@@ -1,0 +1,3 @@
+# source=tmux
+watchtower-main:1.0 %101 51321 /Users/fixture/watchtower active opencode -s ses_fixture_parent_123
+watchtower-child:2.1 %102 51388 /Users/fixture/watchtower stale opencode -s ses_fixture_child_456

@@ -1,0 +1,18 @@
+{
+  "source": "opencode",
+  "schemaVersion": 1,
+  "sessionId": "ses_fixture_child_456",
+  "title": "Watchtower stale child diagnostic",
+  "role": "child",
+  "projectPath": "/Users/fixture/watchtower",
+  "status": "stale",
+  "lastActivityISO8601": "2026-04-27T08:45:00Z",
+  "parentSessionId": "ses_fixture_parent_123",
+  "staleReason": "No transcript or process activity for 45 minutes",
+  "terminal": {
+    "source": "tmux",
+    "sessionName": "watchtower-child",
+    "windowIndex": 2,
+    "paneIndex": 1
+  }
+}

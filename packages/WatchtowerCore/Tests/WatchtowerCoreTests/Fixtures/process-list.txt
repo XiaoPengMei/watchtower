@@ -1,0 +1,6 @@
+# source=process
+# project=/Users/fixture/watchtower
+  PID  PPID STAT COMMAND
+51321 51200 S    /opt/homebrew/bin/opencode -s ses_fixture_parent_123
+51388 51321 S    /opt/homebrew/bin/opencode -s ses_fixture_child_456
+51444 51200 S    /usr/bin/tmux new-session -A -s watchtower-main

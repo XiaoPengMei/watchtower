@@ -1,0 +1,9 @@
+{
+  "source": "terminal",
+  "schemaVersion": 1,
+  "terminalVisibility": "unknown",
+  "projectPath": "/Users/fixture/watchtower",
+  "sessionId": "ses_fixture_child_456",
+  "fallbackCommand": "opencode -s ses_fixture_child_456",
+  "explanationZhCN": "无法定位终端来源，请复制恢复命令后手动打开。"
+}

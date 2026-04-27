@@ -1,0 +1,16 @@
+{
+  "source": "opencode",
+  "schemaVersion": 1,
+  "sessionId": "ses_fixture_parent_123",
+  "title": null,
+  "role": "parent",
+  "projectPath": "/Users/fixture/watchtower",
+  "status": "idle",
+  "lastActivityISO8601": "2026-04-27T09:10:00Z",
+  "fallbackNameCandidates": [
+    "watchtower-mvp",
+    "Run bounded local discovery spike and create parser fixtures",
+    "watchtower",
+    "ses_fixture_parent_123"
+  ]
+}

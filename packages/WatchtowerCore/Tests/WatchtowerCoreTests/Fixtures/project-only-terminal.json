@@ -1,0 +1,9 @@
+{
+  "source": "terminal",
+  "schemaVersion": 1,
+  "terminalVisibility": "project-only",
+  "projectPath": "/Users/fixture/watchtower",
+  "sessionId": "ses_fixture_parent_123",
+  "visibleCommand": "opencode -s ses_fixture_parent_123",
+  "explanationZhCN": "只能确认这个终端属于当前项目，尚不能可靠定位具体窗口。"
+}
